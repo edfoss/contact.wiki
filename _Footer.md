@@ -1,2 +1,2 @@
-<a rel="me" href="https://mstdn.social/@edfoss"></a>
-<a rel="me" href="https://mstdn.social/@topics"></a>
+<a href="https://mstdn.social/@edfoss" rel="me nofollow"></a>
+<a href="https://mstdn.social/@topics" rel="me nofollow"></a>
