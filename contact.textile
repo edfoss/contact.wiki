@@ -16,6 +16,7 @@
 <a rel="me" href="https://mstdn.social/@topics"/>
 <a rel="me" href="https://mastodon.social/@edfoss"/>
 </p>
+<pre><code><a rel="me" href="https://mstdn.social/@edfoss">Contact2</a></code></pre>
 </div>
 </body>
 </html>
